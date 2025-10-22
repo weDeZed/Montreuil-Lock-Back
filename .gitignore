@@ -1,0 +1,34 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environnement
+.env
+
+# Logs
+logs
+*.log
+coverage/
+
+# Tests / Jest
+coverage/
+jest-cache/
+jest-results.json
+
+# Build / temp
+.DS_Store
+*.tmp
+.tmp/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
